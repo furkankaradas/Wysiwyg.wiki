@@ -1,4 +1,6 @@
 # Piece of Work
+## Team Members
+Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
 ## Table of Contents
 * Vision Statement
 * Domain Analysis
@@ -6,8 +8,7 @@
 * Key Use Cases
 * UI Sketches
 * Architecture
-## Team Members
-Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
+
 ## Vision Statement
 
 ## Domain Analysis
