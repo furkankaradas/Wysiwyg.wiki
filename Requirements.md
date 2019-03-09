@@ -3,10 +3,10 @@
 Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
 ## Table of Contents
 * [Vision Statement](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#vision-statement)
-* Domain Analysis
-* UML Use Case Diagram
-* Key Use Cases
-* UI Sketches
+* [Domain Analysis](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#domain-analysis)
+* [UML Use Case Diagram](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#uml-use-case-diagram)
+* [Key Use Cases](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#key-use-cases)
+* [UI Sketches](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
 * Architecture
 
 ## Vision Statement
