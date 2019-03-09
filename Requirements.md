@@ -21,6 +21,11 @@ helloVision
 
 ## Architecture
 ### Backend
+* Java
 ### Frontend
+* Android Studio
 ### Database
+* Back4app
 ### Deployment
+* Android Emulator
+* Google Play Store
