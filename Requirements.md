@@ -20,3 +20,7 @@ helloVision
 ## UI Sketches
 
 ## Architecture
+### Backend
+### Frontend
+### Database
+### Deployment
