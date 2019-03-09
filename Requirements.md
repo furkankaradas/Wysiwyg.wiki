@@ -18,12 +18,12 @@ Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
 ## UI Sketches
 
 ## Architecture
-### Backend
+#### Backend
 * Java
-### Frontend
+#### Frontend
 * Android Studio
-### Database
+#### Database
 * Back4app
-### Deployment
+#### Deployment
 * Android Emulator
 * Google Play Store
