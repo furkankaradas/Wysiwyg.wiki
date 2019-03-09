@@ -8,10 +8,10 @@ Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
 * [Key Use Cases](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#key-use-cases)
 * [UI Sketches](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
 * [Architecture](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
-* * [Backend](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#backend)
-* * [Frontend](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#frontend)
-* * [Database](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#database)
-* * [Deployment](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#deployment)
+  * [Backend](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#backend)
+  * [Frontend](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#frontend)
+  * [Database](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#database)
+  * [Deployment](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#deployment)
 
 ## Vision Statement
 ## Domain Analysis
