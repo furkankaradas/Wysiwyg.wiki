@@ -7,7 +7,7 @@ Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
 * [UML Use Case Diagram](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#uml-use-case-diagram)
 * [Key Use Cases](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#key-use-cases)
 * [UI Sketches](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
-* Architecture
+* [Architecture](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
 
 ## Vision Statement
 
