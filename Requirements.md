@@ -10,7 +10,7 @@ Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
 * [Architecture](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
 
 ## Vision Statement
-
+aaaaa
 ## Domain Analysis
 
 ## UML Use Case Diagram
