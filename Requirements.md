@@ -2,7 +2,7 @@
 ## Team Members
 Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
 ## Table of Contents
-* Vision Statement
+* [Vision Statement](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#vision-statement)
 * Domain Analysis
 * UML Use Case Diagram
 * Key Use Cases
