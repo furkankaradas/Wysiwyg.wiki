@@ -1,14 +1,16 @@
 # Piece of Work
-## Team Members:
+## Table of Contents
+
+## Team Members
 Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
-## Vision Statement:
+## Vision Statement
 
-## Domain Analysis:
+## Domain Analysis
 
-## UML Use Case Diagram:
+## UML Use Case Diagram
 
-## Key Use Cases:
+## Key Use Cases
 
-## UI Sketches:
+## UI Sketches
 
-## Architecture:
+## Architecture
