@@ -15,6 +15,7 @@ Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
 
 ## Vision Statement
 ## Domain Analysis
+   #A. Introduction
 ## UML Use Case Diagram
 
 ## Key Use Cases
