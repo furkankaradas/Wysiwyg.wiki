@@ -31,7 +31,7 @@ This domain analysis contains detailed information about an application that mat
      
 
    ### C. Companies, Employees and System
-        Potential employees are mostly students. But also people who need a daily job will be able to use this application. Any kind of reliable company can use this application. The system will do matching, ensuring safety and sending notifications.
+Potential employees are mostly students. But also people who need a daily job will be able to use this application. Any kind of reliable company can use this application. The system will do matching, ensuring safety and sending notifications.
 
 
 ## UML Use Case Diagram
