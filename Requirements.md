@@ -15,10 +15,10 @@ Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
 
 ## Vision Statement
 ## Domain Analysis
-   # A. Introduction
+   ###  A. Introduction
      This domain analysis contains detailed information about an application that matches employees and companies with daily jobs. This information will guide about how to develop the application's background and user interface.
 
-   # B. General knowledge about the domain
+   ###  B. General knowledge about the domain
      * People and companies will sign up to the system. Every person and company will have a profile.
      * Personal profiles include general information about the employee and criteria to find appropriate jobs.
      * Company profiles include general information about the company.
@@ -28,7 +28,7 @@ Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
      * After the job is completed, both sides can vote for each other.
      * Employees and companies will have a history page to see old jobs and also their active jobs. This page will also allow them to cancel the job offers or edit them.
 
-   # C. Companies, Employees and System
+   ### C. Companies, Employees and System
         Potential employees are mostly students. But also people who need a daily job will be able to use this application. Any kind of reliable company can use this application. The system will do matching, ensuring safety and sending notifications.
 
 
