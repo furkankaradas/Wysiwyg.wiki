@@ -60,7 +60,8 @@ Potential employees are mostly students. But also people who need a daily job wi
 #### Company Worker Match
  1. The necessary information from employees and companies is evaluated by the system and displayed on the screens of both parties.
 #### Job for Company
- 1. ---
+ 1. User(Company) register to the system
+ 2. 
 
 ## UI Sketches
 
