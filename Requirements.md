@@ -43,7 +43,7 @@ Potential employees are mostly students. But also people who need a daily job wi
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/UML.png?raw=true)
 ## Key Use Cases
 #### Criteria
- 1. User(Employee) logs in
+ 1. User(Employee) register to the system
  2. Enter necessary information(personal information, areas of interest, work history, etc.) into the system
  3. (Optinal) User(Employee) can edit the information if necessary
  4. (Optinal) User(Employee) can delete the information if necessary
