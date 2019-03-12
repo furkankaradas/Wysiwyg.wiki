@@ -49,7 +49,10 @@ Potential employees are mostly students. But also people who need a daily job wi
  4. (Optinal) User(Employee) can edit the information if necessary
  4. (Optinal) User(Employee) can delete the information if necessary
 #### Job
- 1. User(Employee) register to the system
+ 1. User(Employee) clicks on Home tab
+ 2. Home screen shows list of matching jobs
+ 3. User(Employee) can click on any job and see the details of these jobs
+ 4. User(Employee) can accept or reject job
 
 ## UI Sketches
 
