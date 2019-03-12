@@ -14,6 +14,8 @@ Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
   * [Deployment](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#deployment)
 
 ## Vision Statement
+Our Project aim is to provide a basic way for employees who wants to find daily work especially students. Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system. After matching completion, system sends notification. The employee will approve or denied job. For instance if job is approved by employee, information appears on employer profile. Our application’s other feature is that they will rate each other. Also we intend to add optinal features and create convenient application. 
+
 ## Domain Analysis
    ###  A. Introduction
 This domain analysis contains detailed information about an application that matches employees and companies with daily jobs. This information will guide about how to develop the application's background and user interface.
