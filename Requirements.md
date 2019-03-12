@@ -43,12 +43,12 @@ Potential employees are mostly students. But also people who need a daily job wi
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UML.png?raw=true)
 ## Key Use Cases
 #### Criteria
- 1. User(Employee) register to the system
+ 1. User(Employee) registers to the system
  2. Enter necessary information(personal information, areas of interest, work history, etc.) into the system
  3. (Optinal) User(Employee) can add new information if necessary
- 4. (Optinal) User(Employee) can edit the information if necessary
- 4. (Optinal) User(Employee) can delete the information if necessary
-#### Job for Employee
+ 4. (Optinal) User(Employee) can edit created information if necessary
+ 4. (Optinal) User(Employee) can delete created information if necessary
+#### Job
  1. User clicks on Home tab
  2. Home screen shows list of matching jobs
  3. User can click on any job and see the details of these jobs
@@ -59,9 +59,11 @@ Potential employees are mostly students. But also people who need a daily job wi
  1. When both employees and companies can apply/reject the job, system send notification both sides.
 #### Company Worker Match
  1. The necessary information from employees and companies is evaluated by the system and displayed on the screens of both parties.
-#### Job for Company
- 1. User(Company) register to the system
- 2. 
+#### Job Advertisement
+ 1. User(Company) registers to the system
+ 2. User(Company) can create a new job advertisement
+ 3. User(Company) can edit the created advertisement
+ 4. User(Company) can delete the created advertisement
 
 ## UI Sketches
 
