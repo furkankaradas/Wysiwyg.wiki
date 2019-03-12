@@ -40,7 +40,7 @@ Potential employees are mostly students. But also people who need a daily job wi
 
 
 ## UML Use Case Diagram
-![](https://github.com/furkankaradas/Wysiwyg/blob/Merve/UML.png?raw=true)
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/UML.png?raw=true)
 ## Key Use Cases
 
 ## UI Sketches
