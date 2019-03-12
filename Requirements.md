@@ -32,7 +32,7 @@ This domain analysis contains detailed information about an application that mat
 * Employees and companies will have a history page to see old jobs and also their active jobs. This page will also allow them to cancel the job offers or edit them.
      
 
-   ### C. Companies, Employees and System
+### C. Companies, Employees and System
 Potential employees are mostly students. But also people who need a daily job will be able to use this application. Any kind of reliable company can use this application. The system will do matching, ensuring safety and sending notifications.
 
 
