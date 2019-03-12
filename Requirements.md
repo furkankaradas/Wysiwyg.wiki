@@ -4,6 +4,9 @@ Elif Başak KOÇ, Merve TALAKACI, Kenan ÖZÜTEMİZ, Furkan KARADAŞ
 ## Table of Contents
 * [Vision Statement](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#vision-statement)
 * [Domain Analysis](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#domain-analysis)
+  * [Introduction](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#a-introduction)
+  * [General Knowledge About The Domain](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#b-general-knowledge-about-the-domain)
+  * [Companies, Employees and System](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#c-companies-employees-and-system)
 * [UML Use Case Diagram](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#uml-use-case-diagram)
 * [Key Use Cases](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#key-use-cases)
 * [UI Sketches](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
@@ -21,7 +24,7 @@ Our Project aim is to provide a basic way for employees who wants to find daily 
 This domain analysis contains detailed information about an application that matches employees and companies with daily jobs. This information will guide about how to develop the application's background and user interface.
      
 
-###  B. General knowledge about the domain
+###  B. General Knowledge About The Domain
 * People and companies will sign up to the system. Every person and company will have a profile.
 * Personal profiles include general information about the employee and criteria to find appropriate jobs.
 * Company profiles include general information about the company.
