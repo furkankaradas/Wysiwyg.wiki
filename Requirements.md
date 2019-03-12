@@ -48,11 +48,13 @@ Potential employees are mostly students. But also people who need a daily job wi
  3. (Optinal) User(Employee) can add new information if necessary
  4. (Optinal) User(Employee) can edit the information if necessary
  4. (Optinal) User(Employee) can delete the information if necessary
-#### Job
- 1. User(Employee) clicks on Home tab
+#### Job for Employee
+ 1. User clicks on Home tab
  2. Home screen shows list of matching jobs
- 3. User(Employee) can click on any job and see the details of these jobs
- 4. User(Employee) can accept or reject job
+ 3. User can click on any job and see the details of these jobs
+ 4. User can accept or reject job
+#### Vote
+ 1. Both employees and companies can vote for each other at the end of job.
 
 ## UI Sketches
 
