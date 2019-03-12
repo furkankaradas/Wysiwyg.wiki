@@ -55,6 +55,10 @@ Potential employees are mostly students. But also people who need a daily job wi
  4. User can accept or reject job
 #### Vote
  1. Both employees and companies can vote for each other at the end of job.
+#### Send Notification
+ 1. When both employees and companies can apply/reject the job, system send notification both sides.
+#### Company Worker Match
+ 1. The necessary information from employees and companies is evaluated by the system and displayed on the screens of both parties.
 
 ## UI Sketches
 
