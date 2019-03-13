@@ -52,7 +52,8 @@ Potential employees are mostly students. But also people who need a daily job wi
  1. User(Employee) clicks on Home tab
  2. Home screen shows list of matching jobs
  3. User(Employee) can click on any job and see the details of these jobs
- 4. User(Employee) can accept or reject job
+ 4. User(Employee) can apply a job.
+ 5. User(Employee) can cancel the current job.
 #### Vote
  1. Both employees and companies can vote for each other at the end of job.
 #### Send Notification
