@@ -32,7 +32,7 @@ This domain analysis contains detailed information about an application that mat
 * Once the person has filled out her/his profile, she/he will be able to see the jobs that suit her/him on his home page.
 * When the person applies to one of the job offers, the company will be notified. If the company approves the application, the system will match them and the notification will be sent to both sides.
 * After the job is completed, both sides can vote for each other.
-* Employees and companies will have a history page to see old jobs and also their active jobs. This page will also allow them to cancel the job offers or edit them.
+* Employees and companies will have a history page to see old jobs and also their current matched jobs. This page will also allow them to cancel the job offers or edit them.
      
 
 #### C. Companies, Employees and System
