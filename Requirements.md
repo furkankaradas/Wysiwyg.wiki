@@ -62,6 +62,10 @@ Potential employees are mostly students. But also people who need a daily job wi
  2. User(Company) can create a new job advertisement
  3. User(Company) can edit the created advertisement
  4. User(Company) can delete the created advertisement
+#### Show Employee List
+ 1. Home screen shows list of employee on the match job
+#### Reject Matching Job
+ 1. 
 
 ## UI Sketches
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/349C41FF48F74F90B8D7CB0CD0D0DD2E.jpg)
