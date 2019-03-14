@@ -65,7 +65,7 @@ Potential employees are mostly students. But also people who need a daily job wi
 #### Show Employee List
  1. Home screen shows list of employee on the match job
 #### Reject Matching Job
- 1. When the job is accepted, it can cancel the job if there is a problem.
+ 1. After the job is matched, company may reject the employee when there is a problem with the employee.
 
 ## UI Sketches
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/349C41FF48F74F90B8D7CB0CD0D0DD2E.jpg)
