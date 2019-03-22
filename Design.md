@@ -7,7 +7,7 @@
 * [UML Use Case Diagram](https://github.com/furkankaradas/Wysiwyg/wiki/Design#uml-use-case-diagram)
 * [Key Use Cases](https://github.com/furkankaradas/Wysiwyg/wiki/Design#key-use-cases)
 * [UI Sketches](https://github.com/furkankaradas/Wysiwyg/wiki/Design#ui-sketches)
-* [UML Diagram]()
+* [UML Diagram](https://github.com/furkankaradas/Wysiwyg/wiki/Design#uml-diagram)
 * [Architecture](https://github.com/furkankaradas/Wysiwyg/wiki/Design#architecture)
   * [Backend](https://github.com/furkankaradas/Wysiwyg/wiki/Design#backend)
   * [Frontend](https://github.com/furkankaradas/Wysiwyg/wiki/Design#frontend)
