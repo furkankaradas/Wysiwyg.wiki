@@ -7,12 +7,12 @@
 * [UML Use Case Diagram](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#uml-use-case-diagram)
 * [Key Use Cases](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#key-use-cases)
 * [UI Sketches](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
+* [UML Diagram](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
 * [Architecture](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
   * [Backend](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#backend)
   * [Frontend](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#frontend)
   * [Database](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#database)
   * [Deployment](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#deployment)
-* [UML Diagram](https://github.com/furkankaradas/Wysiwyg/wiki/Requirements#ui-sketches)
 
 ## Vision Statement
 Our Project aim is to provide a basic way for employees who wants to find daily work especially students. Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system. After matching completion, system sends notification. The employee will approve or denied job. For instance, if job is approved by employee, information appears on employer profile. Our application’s other feature is that they will rate each other. Also, we intend to add optinal features and create convenient application. 
