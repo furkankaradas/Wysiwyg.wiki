@@ -75,7 +75,7 @@ Potential employees are mostly students. But also people who need a daily job wi
 
 ## UML Diagram
 
-![](https://github.com/furkankaradas/Wysiwyg/Documents/UIsketchs/classDiagram.jpg)
+![](https://github.com/furkankaradas/Wysiwyg/tree/master/Documents/UI%20sketchs/classDiagram.jpg)
     
 ## Architecture
 #### Backend
