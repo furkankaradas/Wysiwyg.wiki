@@ -36,14 +36,22 @@
 #### Definitions, acronyms, and abbreviations
 #### References
 #### Overview
+
 ## Current System
 
 ## Proposed System
 #### Overview
 #### Functional requirements
 #### Non functional requirements
+##### Usability
+##### Reliability
+##### Performance
+##### Supportability
+##### Implementation
+##### Interface
+##### Packaging
+##### Legal
+
 #### System models
-
-
 
 ## Glossary
