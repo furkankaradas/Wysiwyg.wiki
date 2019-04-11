@@ -1,4 +1,4 @@
-## Table of Content (RAD Document)
+## Table of Content
 1. [Introduction]()
    1. [Purpose of the system]()
    2. [Scope of the system]()
