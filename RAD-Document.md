@@ -1,4 +1,4 @@
-## Requirements Analysis Document (RAD)
+## Table of Content (RAD Document)
 1. [Introduction]()
    1. [Purpose of the system]()
    2. [Scope of the system]()
