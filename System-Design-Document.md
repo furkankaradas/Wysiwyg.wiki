@@ -1,4 +1,4 @@
-## Table of Content (SDD)
+## Table of Content 
 1. [Introduction]()
    1. [Purpose of the system]()
    2. [Design goals]()
