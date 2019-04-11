@@ -39,9 +39,9 @@
 
 ## Current System (Kenan)
 
-## Proposed System
+## Proposed System (Merve & Başak)
 #### Overview
-#### Functional requirements
+#### Functional requirements 
 #### Non functional requirements
 ###### Usability
 ###### Reliability
@@ -52,7 +52,7 @@
 ###### Packaging
 ###### Legal
 
-#### System models (Merve & Başak)
+#### System models 
 ###### Scenarios
 ###### Use case model
 ###### Object model
