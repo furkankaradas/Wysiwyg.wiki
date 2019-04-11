@@ -29,7 +29,7 @@
 
 ***
 
-## Introduction
+## Introduction (Furkan)
 #### Purpose of the system
 #### Scope of the system
 #### Objectives and success criteria of the project
@@ -37,7 +37,7 @@
 #### References
 #### Overview
 
-## Current System
+## Current System (Kenan)
 
 ## Proposed System
 #### Overview
@@ -52,7 +52,7 @@
 ###### Packaging
 ###### Legal
 
-#### System models
+#### System models (Merve & Başak)
 ###### Scenarios
 ###### Use case model
 ###### Object model
