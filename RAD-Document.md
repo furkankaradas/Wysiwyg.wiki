@@ -59,7 +59,7 @@
 ###### Dynamic model
 ###### User Interface
 
-## Glossary
+## Glossary (Furkan)
 
 
 
