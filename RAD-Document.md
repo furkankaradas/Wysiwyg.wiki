@@ -30,11 +30,11 @@
 ***
 
 ## Introduction
-
 #### Purpose of the system
 Our Project aim is to provide a basic way for employees who wants to find daily work especially students.
 
 #### Scope of the system
+This project is a mobile application that gives daily job advertisements and used by daily employees and companies. The specific implementations of the project can be found in this iteration and past.
 
 #### Objectives and success criteria of the project
 Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system. After matching completion, system sends notification. The employee will approve or denied job. For instance, if job is approved by employee, information appears on employer profile. Our application’s other feature is that they will rate each other. Also, we intend to add optinal features and create convenient application.
