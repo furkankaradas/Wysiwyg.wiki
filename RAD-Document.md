@@ -37,7 +37,7 @@ Our Project aim is to provide a basic way for employees who wants to find daily 
 #### Scope of the system
 
 #### Objectives and success criteria of the project
-Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system. After matching completion, system sends notification. The employee will approve or denied job. For instance, if job is approved by employee, information appears on employer profile. Our application’s other feature is that they will rate each other.
+Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system. After matching completion, system sends notification. The employee will approve or denied job. For instance, if job is approved by employee, information appears on employer profile. Our application’s other feature is that they will rate each other. Also, we intend to add optinal features and create convenient application.
 
 #### Definitions, acronyms, and abbreviations
 
