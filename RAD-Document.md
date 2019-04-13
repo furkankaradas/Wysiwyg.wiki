@@ -32,7 +32,7 @@
 ## Introduction
 
 #### Purpose of the system
-Project purpose is to provide a basic way for employees who wants to find daily work especially students.
+Our Project aim is to provide a basic way for employees who wants to find daily work especially students.
 
 #### Scope of the system
 
