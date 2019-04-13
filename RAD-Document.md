@@ -45,6 +45,7 @@ Both employee and employer must fill criterias about job. Criterias are consider
 Object-Oriented Software Engineering Using UML, Patterns, and Java, Bernd Bruegge and Allen H. Dutoit (Third Edition)
 
 #### Overview
+This project is a platform where people can find daily jobs and earn money according to their needs. Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system. 
 
 ## Current System (Kenan)
 
