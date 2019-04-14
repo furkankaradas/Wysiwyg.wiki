@@ -67,9 +67,9 @@ This section provides a functional overview of our project. This will again be p
 * Reliability: Users will receive fewer errors and their data/information will be in safe.
 * Performance: Software will be more efficient and execute more rapidly.
 * Supportability: We will use frameworks to control design, so it will improve supportability. 
-* Implementation: We use back4app for database, java for coding part.
-* Interface: The Androis Studio is used for interface.
-* Packaging:
+* Implementation: We will use java for implementation and development for project.
+* Interface: The Androis Studio is used for interface. It will be an interface design that users can easily manage.
+* Packaging: The packing process will be on the internet, Back4app will provide this working.
 * Legal:
 
 #### System models 
