@@ -81,11 +81,12 @@ This section provides a functional overview of our project. This will again be p
 
 ###### Dynamic model
 1. Sequence Diagrams
-# Company 
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/CompanySequenceDiagram.png?raw=true)
-# Employee
+
+
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/EmployeeSequenceDiagram.png?raw=true)
-# System
+
+
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/SystemSequence.png?raw=true)
 ###### User Interface
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/349C41FF48F74F90B8D7CB0CD0D0DD2E.jpg)
