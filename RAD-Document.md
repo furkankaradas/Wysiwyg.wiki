@@ -51,6 +51,7 @@ Our project is a platform where people can find daily jobs and earn money accord
 
 ## Proposed System (Merve & Başak)
 #### Overview
+This section provides a functional overview of our project. This will again be properly be divided into functional requirements and non functional requirements.
 #### Functional requirements 
 * People and companies will sign up to the system. Every person and company will have a profile.
 * Personal profiles include general information about the employee and criteria to find appropriate jobs.
