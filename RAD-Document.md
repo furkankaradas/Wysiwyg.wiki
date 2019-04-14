@@ -77,7 +77,9 @@ Our project is a platform where people can find daily jobs and earn money accord
 ###### Object model
 ###### Dynamic model
 ###### User Interface
-
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/349C41FF48F74F90B8D7CB0CD0D0DD2E.jpg)
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/7C1670506F6A432B964EE305089C720F.jpg)
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/B95DBE75D8F24FEE96C7194D28FF2532.jpg)
 ## Glossary (Furkan)
 
 
