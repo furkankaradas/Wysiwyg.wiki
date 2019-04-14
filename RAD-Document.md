@@ -52,6 +52,15 @@ Our project is a platform where people can find daily jobs and earn money accord
 ## Proposed System (Merve & Başak)
 #### Overview
 #### Functional requirements 
+* People and companies will sign up to the system. Every person and company will have a profile.
+* Personal profiles include general information about the employee and criteria to find appropriate jobs.
+* Company profiles include general information about the company.
+* Companies will also have another page, they will be able to publish open jobs and the information about these jobs on that page.
+* Once the person has filled out her/his profile, she/he will be able to see the jobs that suit her/him on his home page.
+* When the person applies to one of the job offers, the company will be notified. If the company approves the application, the system will match them and the notification will be sent to both sides.
+* After the job is completed, both sides can vote for each other.
+* Employees and companies will have a history page to see old jobs and also their current matched jobs. This page will also allow them to cancel the job offers or edit them.
+
 #### Non functional requirements
 ###### Usability
 ###### Reliability
