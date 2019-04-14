@@ -70,7 +70,8 @@ This section provides a functional overview of our project. This will again be p
 * Implementation: We will use java for implementation and development for project.
 * Interface: The Androis Studio is used for interface. It will be an interface design that users can easily manage.
 * Packaging: The packing process will be on the internet, Back4app will provide this working.
-* Legal:
+* Legal: There will be no violation of any legal rule. When necessary, the details of the related persons will be discussed legally and the project will be presented in the most legal way.
+
 
 #### System models 
 ###### Scenarios
