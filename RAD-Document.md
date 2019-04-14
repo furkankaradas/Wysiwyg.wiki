@@ -47,9 +47,9 @@ Object-Oriented Software Engineering Using UML, Patterns, and Java, Bernd Bruegg
 #### Overview
 Our project is a platform where people can find daily jobs and earn money according to their needs. Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system. 
 
-## Current System (Kenan)
+## Current System
 
-## Proposed System (Merve & Başak)
+## Proposed System
 #### Overview
 This section provides a functional overview of our project. This will again be properly be divided into functional requirements and non functional requirements.
 #### Functional requirements 
@@ -97,7 +97,7 @@ This section provides a functional overview of our project. This will again be p
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/349C41FF48F74F90B8D7CB0CD0D0DD2E.jpg)
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/7C1670506F6A432B964EE305089C720F.jpg)
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/B95DBE75D8F24FEE96C7194D28FF2532.jpg)
-## Glossary (Furkan)
+## Glossary
 
 
 
