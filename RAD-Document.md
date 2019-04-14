@@ -88,6 +88,7 @@ This section provides a functional overview of our project. This will again be p
 
 
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/SystemSequence.png?raw=true)
+
 2.Activity Diagrams
 
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/Untitled%20Diagram.jpg?raw=true)
