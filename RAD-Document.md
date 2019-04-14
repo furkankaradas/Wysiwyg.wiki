@@ -74,6 +74,7 @@ Our project is a platform where people can find daily jobs and earn money accord
 #### System models 
 ###### Scenarios
 ###### Use case model
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UML.png?raw=true)
 ###### Object model
 ###### Dynamic model
 ###### User Interface
