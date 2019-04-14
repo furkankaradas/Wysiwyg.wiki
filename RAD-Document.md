@@ -67,7 +67,7 @@ This section provides a functional overview of our project. This will again be p
 * Reliability: Users will receive fewer errors and their data/information will be in safe.
 * Performance: Software will be more efficient and execute more rapidly.
 * Supportability: We will use frameworks to control design, so it will improve supportability. 
-* Implementation:
+* Implementation: We use back4app for database, java for coding part.
 * Interface: 
 * Packaging:
 * Legal:
