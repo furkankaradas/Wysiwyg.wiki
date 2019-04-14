@@ -63,7 +63,7 @@ This section provides a functional overview of our project. This will again be p
 * Employees and companies will have a history page to see old jobs and also their current matched jobs. This page will also allow them to cancel the job offers or edit them.
 
 #### Non functional requirements
-###### Usability
+* Usability
 ###### Reliability
 ###### Performance
 ###### Supportability
