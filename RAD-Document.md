@@ -63,14 +63,14 @@ This section provides a functional overview of our project. This will again be p
 * Employees and companies will have a history page to see old jobs and also their current matched jobs. This page will also allow them to cancel the job offers or edit them.
 
 #### Non functional requirements
-* Usability
-###### Reliability
-###### Performance
-###### Supportability
-###### Implementation
-###### Interface
-###### Packaging
-###### Legal
+* Usability: It will have a design that the user can use without difficulty and can easily understand the functions of the system. The explanations will guide the user in a clear and appropriate way.
+* Reliability: Users will receive fewer errors and their data/information will be in safe.
+* Performance: Software will be more efficient and execute more rapidly.
+* Supportability: We will use frameworks to control design, so it will improve supportability. 
+* Implementation:
+* Interface: 
+* Packaging:
+* Legal:
 
 #### System models 
 ###### Scenarios
