@@ -48,7 +48,7 @@ Object-Oriented Software Engineering Using UML, Patterns, and Java, Bernd Bruegg
 Our project is a platform where people can find daily jobs and earn money according to their needs. Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system. 
 
 ## Current System
-No system is in place. We are developing an application via android studio for now. At the end of the project we will now install the app store or access the application from the apk.arant web site.
+No system is in place. We are developing an application via android studio for now. At the end of the project we will now install the app store or access the application from the apk in web site.
 ## Proposed System
 #### Overview
 This section provides a functional overview of our project. This will again be properly be divided into functional requirements and non functional requirements.
