@@ -68,7 +68,7 @@ This section provides a functional overview of our project. This will again be p
 * Performance: Software will be more efficient and execute more rapidly.
 * Supportability: We will use frameworks to control design, so it will improve supportability. 
 * Implementation: We use back4app for database, java for coding part.
-* Interface: 
+* Interface: The Androis Studio is used for interface.
 * Packaging:
 * Legal:
 
