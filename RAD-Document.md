@@ -80,6 +80,10 @@ This section provides a functional overview of our project. This will again be p
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/classDiagram.jpg?raw=true)    
 
 ###### Dynamic model
+1. Sequence Diagrams
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/CompanySequenceDiagram.png?raw=true)
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/EmployeeSequenceDiagram.png?raw=true)
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/SystemSequence.png?raw=true)
 ###### User Interface
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/349C41FF48F74F90B8D7CB0CD0D0DD2E.jpg)
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/UI%20sketchs/7C1670506F6A432B964EE305089C720F.jpg)
