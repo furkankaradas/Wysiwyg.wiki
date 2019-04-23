@@ -51,5 +51,5 @@ Back4App is an open source backend that uses Parse framework and helps developer
 #### Boundary conditions
 For employer account, the tax number of the employer must be entered into the system and verified. Once these conditions are fulfilled, employer account is activated and can place a job advertisement. Thus, the system is limited.
 ## Subsystem services
-
+In this section, we will the describe subsystems of our project. Our project has two subsystems: client and server sides. In client side, the user will interact with the system. When user enters login or register information in the application, client will send the login request to the server and the user will be logged in the system. In server side, entire data of client will be taken from the server.
 ## Glossary
