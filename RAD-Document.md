@@ -40,7 +40,10 @@ Our project is a mobile application that gives daily job advertisements and used
 Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system. After matching completion, system sends notification. The employee will approve or denied job. For instance, if job is approved by employee, information appears on employer profile. Our application’s other feature is that they will rate each other. Also, we intend to add optinal features and create convenient application.
 
 #### Definitions, acronyms, and abbreviations
-
+**Sign Up:** The employee or employer will be able to create a profile. <br>
+**Log In:** The employee will be able to enter the application with an account which was created before. The employer's tax number must be verified for enter the system. <br>
+**Add/View Jobs:** The employer can add job advertisement to the system. The employee can see the active works. <br>
+**Company/Employee Profile:** The employer/employee would be able to see the profile. <br>
 #### References
 Object-Oriented Software Engineering Using UML, Patterns, and Java, Bernd Bruegge and Allen H. Dutoit (Third Edition)
 
