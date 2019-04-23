@@ -49,7 +49,7 @@ Each employee and employer has separate accounts that are protected by user entr
 #### Global software control
 Back4App is an open source backend that uses Parse framework and helps developers build scalable and extensible applications at a much more rapid pace. It is a fully managed backend platform comprising Automated Provisioning and Scaling of Parse Server Applications, App Migration, Web-Based Management Tools, Reliability, Backup and Recovery, 24/7 Monitoring and Alerting, Expert Support, and many other valuable features. One of the key merits of Back4App is that it allows you to customize and optimize each app differently. Therefore our software controls handled by checked Back4App.
 #### Boundary conditions
-One of the main proposals of boundary conditions is  
+For employer account, the tax number of the employer must be entered into the system and verified. Once these conditions are fulfilled, employer account is activated and can place a job advertisement. Thus, the system is limited.
 ## Subsystem services
 
 ## Glossary
