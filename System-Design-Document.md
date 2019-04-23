@@ -20,15 +20,14 @@
 ***
 ## Introduction
 #### Purpose of the system
-
+Our Project aim is to provide a basic way for employees who wants to find daily work especially students.
 #### Design Goals
-
+Our project is a mobile application that gives daily job advertisements and used by daily employees and companies. The specific implementations of the project can be found in this iteration and past.
 #### Definitions, acronyms, and abbreviations
-
 #### References
-
+Object-Oriented Software Engineering Using UML, Patterns, and Java, Bernd Bruegge and Allen H. Dutoit (Third Edition)
 #### Overview
-
+Our project is a platform where people can find daily jobs and earn money according to their needs. Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system.
 ## Current software architecture
 
 ## Proposed software architecture
