@@ -42,7 +42,7 @@ Our project is a platform where people can find daily jobs and earn money accord
 #### Hardware/software mapping
 
 #### Persistent data management
-
+Any information entered by users will be saved in the database and kept with Back4app. User information or company information or any required information will be drawn from the database in Back4app in the same way. User information or company information will be checked when necessary. Data management will be provided only by admin.
 #### Access control and security
 Each employee and employer has separate accounts that are protected by user entries and passwords. If you want to open an employer account, you must enter the tax number given to you by the government. Once the tax number has been verified, it will be activated account in the system. Thus, it has been aimed to increase the level of trust between employer and employee.
 
