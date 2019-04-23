@@ -40,7 +40,7 @@ Like in most software, we also used three-tier architecture. The presentation ti
 #### Overview
 
 #### Subsystem decomposition
-
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/Subsystem%20Decomposition1.jpg?raw=true)
 #### Hardware/software mapping
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/HW_SW1.jpg?raw=true)
 #### Persistent data management
