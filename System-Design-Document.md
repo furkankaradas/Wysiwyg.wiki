@@ -15,7 +15,7 @@
    6. [Global software control](https://github.com/furkankaradas/Wysiwyg/wiki/System-Design-Document#global-software-control)
    7. [Boundary conditions](https://github.com/furkankaradas/Wysiwyg/wiki/System-Design-Document#boundary-conditions)
 4. [Subsystem services](https://github.com/furkankaradas/Wysiwyg/wiki/System-Design-Document#subsystem-services)
-5. [Glossary]()
+5. [Glossary](https://github.com/furkankaradas/Wysiwyg/wiki/System-Design-Document#glossary)
 
 ***
 ## Introduction
