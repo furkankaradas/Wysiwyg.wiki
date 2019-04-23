@@ -31,9 +31,11 @@ Our project is a mobile application that gives daily job advertisements and used
 #### References
 Object-Oriented Software Engineering Using UML, Patterns, and Java, Bernd Bruegge and Allen H. Dutoit (Third Edition)
 #### Overview
-Our project is a platform where people can find daily jobs and earn money according to their needs. Both employee and employer must fill criterias about job. Criterias are considered and they are matched by system.
+Our project is a platform where people can find daily jobs and earn money according to their needs. Both employee and employer must fill criteria about the job. Criterias are considered and they are matched by system.
 ## Current software architecture
+Like in most software, we also used three-tier architecture. The presentation tier is a component for users. Users directly interact with our mobile application. Logic tier translates user actions at the mobile application (which is presentation tier) to the functionality that drives application behavior. The data tier stores the application data (in this case, employee information, company information, and job information).
 
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/Untitled%20Diagram%20(1).jpg)
 ## Proposed software architecture
 #### Overview
 
