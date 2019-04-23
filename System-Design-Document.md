@@ -40,6 +40,7 @@ Our project is a platform where people can find daily jobs and earn money accord
 #### Persistent data management
 
 #### Access control and security
+Each employee and employer has separate accounts that are protected by user entries and passwords. If you want to open an employer account, you must enter the tax number given to you by the government. Once the tax number has been verified, it will be activated account in the system. Thus, it is aimed to increase the level of trust between employer and employee.
 
 #### Global software control
 
