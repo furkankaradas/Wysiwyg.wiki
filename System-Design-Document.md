@@ -25,9 +25,9 @@ Our Project aim is to provide a basic way for employees who wants to find daily 
 Our project is a mobile application that gives daily job advertisements and used by daily employees and companies. The specific implementations of the project can be found in this iteration and past.
 #### Definitions, acronyms, and abbreviations
 **Sign Up:** The employee or employer will be able to create a profile. <br>
-**Log In:** The employee will be able to enter the application with an account which was created before. The employer's tax number must be verified for enter the system.
-**Add/View Jobs:** The employer can add job advertisement to the system. The employee can see the active works.
-**Company/Employee Profile:** The employer/employee would be able to see the profile.
+**Log In:** The employee will be able to enter the application with an account which was created before. The employer's tax number must be verified for enter the system. <br>
+**Add/View Jobs:** The employer can add job advertisement to the system. The employee can see the active works. <br>
+**Company/Employee Profile:** The employer/employee would be able to see the profile. <br>
 #### References
 Object-Oriented Software Engineering Using UML, Patterns, and Java, Bernd Bruegge and Allen H. Dutoit (Third Edition)
 #### Overview
