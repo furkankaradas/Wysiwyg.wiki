@@ -42,7 +42,7 @@ Like in most software, we also used three-tier architecture. The presentation ti
 #### Subsystem decomposition
 
 #### Hardware/software mapping
-
+![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/HW_SW.gif?raw=true)
 #### Persistent data management
 Any information entered by users will be saved in the database and kept with Back4app. User information or company information or any required information will be drawn from the database in Back4app in the same way. User information or company information will be checked when necessary. Data management will be provided only by admin.
 #### Access control and security
