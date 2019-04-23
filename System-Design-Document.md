@@ -47,7 +47,7 @@ Our project is a platform where people can find daily jobs and earn money accord
 Each employee and employer has separate accounts that are protected by user entries and passwords. If you want to open an employer account, you must enter the tax number given to you by the government. Once the tax number has been verified, it will be activated account in the system. Thus, it has been aimed to increase the level of trust between employer and employee.
 
 #### Global software control
-Back4App is an open source backend that uses Parse framework and helps developers build scalable and extensible applications at a much more rapid pace. It is a fully managed backend platform comprising Automated Provisioning and Scaling of Parse Server Applications, App Migration, Web-Based Management Tools, Reliability, Backup and Recovery, 24*7 Monitoring and Alerting, Expert Support, and many other valuable features. One of the key merits of Back4App is that it allows you to customize and optimize each app differently. Therefore our software controls handled by checked Back4app.
+Back4App is an open source backend that uses Parse framework and helps developers build scalable and extensible applications at a much more rapid pace. It is a fully managed backend platform comprising Automated Provisioning and Scaling of Parse Server Applications, App Migration, Web-Based Management Tools, Reliability, Backup and Recovery, 24/7 Monitoring and Alerting, Expert Support, and many other valuable features. One of the key merits of Back4App is that it allows you to customize and optimize each app differently. Therefore our software controls handled by checked Back4App.
 #### Boundary conditions
 One of the main proposals of boundary conditions is  
 ## Subsystem services
