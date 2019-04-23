@@ -38,7 +38,7 @@ Like in most software, we also used three-tier architecture. The presentation ti
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/Untitled%20Diagram%20(1).jpg)
 ## Proposed software architecture
 #### Overview
-
+In our project data recording and control will be created by processing specific protocols. The Employee and Company information will be saved in the database and used by the admin. In the software part, applications like back4app and Android studio will be used. In the background as well as in the background data will be used in a safe and efficient way.
 #### Subsystem decomposition
 ![](https://github.com/furkankaradas/Wysiwyg/blob/master/Documents/Subsystem%20Decomposition1.jpg?raw=true)
 #### Hardware/software mapping
